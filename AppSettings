@@ -1,0 +1,21 @@
+{
+  "name": "AppSettings",
+  "type": "object",
+  "properties": {
+    "setting_key": {
+      "type": "string",
+      "description": "Setting identifier"
+    },
+    "setting_value": {
+      "type": "string",
+      "description": "Setting value"
+    },
+    "gpay_qr_url": {
+      "type": "string",
+      "description": "GPay QR code image URL"
+    }
+  },
+  "required": [
+    "setting_key"
+  ]
+}
